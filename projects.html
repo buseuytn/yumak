@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projelerim | Mor İlmek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Mor İlmek</a>
+    <button id="theme" type="button">Koyu mod</button>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav id="nav"><a href="index.html">Ana Sayfa</a><a href="about.html">Hakkımda</a><a href="projects.html" aria-current="page">Projelerim</a><a href="contact.html">İletişim</a></nav>
+  </header>
+  <main>
+    <h1>Projelerim</h1>
+    <p class="lead">Tasarladığım el yapımı ürün koleksiyonu.</p>
+    <div class="filters">
+      <button class="on" data-filter="all">Tümü</button><button data-filter="giyim">Giyim</button><button data-filter="aksesuar">Aksesuar</button><button data-filter="ev">Ev</button><button data-filter="oyuncak">Oyuncak</button>
+    </div>
+    <div class="grid">
+      <article class="card" data-cat="giyim">
+        <img src="images/atki.jpg" alt="Lavanta Atkı">
+        <div><h3>Lavanta Atkı</h3><p>Yumuşak akrilik-yün karışımı, 180 cm, saç örgüsü deseni.</p>
+        <p class="price">450 TL</p><a class="btn" href="contact.html?urun=Lavanta Atkı">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="aksesuar">
+        <img src="images/canta.jpg" alt="Mor Bahçe Çanta">
+        <div><h3>Mor Bahçe Çanta</h3><p>Pamuk ipten tığ işi omuz çantası, astarlı ve günlük kullanıma uygun.</p>
+        <p class="price">600 TL</p><a class="btn" href="contact.html?urun=Mor Bahçe Çanta">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="ev">
+        <img src="images/battaniye.jpg" alt="Menekşe Battaniye">
+        <div><h3>Menekşe Battaniye</h3><p>Motifleri tek tek örülüp birleştirilen 100×140 cm diz battaniyesi.</p>
+        <p class="price">1250 TL</p><a class="btn" href="contact.html?urun=Menekşe Battaniye">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="oyuncak">
+        <img src="images/ayi.jpg" alt="Amigurumi Ayıcık">
+        <div><h3>Amigurumi Ayıcık</h3><p>25 cm boyunda, elyaf dolgulu, işleme gözlü sevimli arkadaş.</p>
+        <p class="price">380 TL</p><a class="btn" href="contact.html?urun=Amigurumi Ayıcık">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="giyim">
+        <img src="images/hirka.jpg" alt="Lila Hırka">
+        <div><h3>Lila Hırka</h3><p>Bol kesim, düğmeli ve cepli, kalın örgü hırka.</p>
+        <p class="price">950 TL</p><a class="btn" href="contact.html?urun=Lila Hırka">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="ev">
+        <img src="images/yastik.jpg" alt="Ponpon Yastık">
+        <div><h3>Ponpon Yastık</h3><p>40×40 cm, köşeleri ponponlu, kılıfı çıkarılabilir yastık.</p>
+        <p class="price">320 TL</p><a class="btn" href="contact.html?urun=Ponpon Yastık">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="giyim">
+        <img src="images/bere.jpg" alt="Ponponlu Bere">
+        <div><h3>Ponponlu Bere</h3><p>Katlamalı kenarlı, büyük ponponlu sıcak bere.</p>
+        <p class="price">220 TL</p><a class="btn" href="contact.html?urun=Ponponlu Bere">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="giyim">
+        <img src="images/eldiven.jpg" alt="Menekşe Eldiven">
+        <div><h3>Menekşe Eldiven</h3><p>Yumuşak yünden, bilekleri lastik örgü eldiven.</p>
+        <p class="price">200 TL</p><a class="btn" href="contact.html?urun=Menekşe Eldiven">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="ev">
+        <img src="images/cicek.jpg" alt="Şönil Çiçek">
+        <div><h3>Şönil Çiçek</h3><p>Solmayan, elde şekillendirilen şönil çiçek. Hediye ve dekor için.</p>
+        <p class="price">150 TL</p><a class="btn" href="contact.html?urun=Şönil Çiçek">Sipariş ver</a></div>
+      </article>
+    </div>
+  </main>
+  <footer>Mor İlmek. İlmek ilmek, elde örülür. © <span id="year">2026</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

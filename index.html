@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ana Sayfa | Mor İlmek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Mor İlmek</a>
+    <button id="theme" type="button">Koyu mod</button>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav id="nav"><a href="index.html" aria-current="page">Ana Sayfa</a><a href="about.html">Hakkımda</a><a href="projects.html">Projelerim</a><a href="contact.html">İletişim</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div><h1>Her ilmeğinde el emeği</h1>
+      <p>Atkıdan amigurumiye, sipariş üzerine özenle örülen sıcacık parçalar.</p>
+      <a class="btn" href="projects.html">Ürünleri gör</a></div>
+      <img src="images/yumak.jpg" alt="Mor yün yumağı ve şişler">
+    </section>
+    <h2>Öne çıkanlar</h2>
+    <div class="grid">
+      <article class="card" data-cat="giyim">
+        <img src="images/atki.jpg" alt="Lavanta Atkı">
+        <div><h3>Lavanta Atkı</h3><p>Yumuşak akrilik-yün karışımı, 180 cm, saç örgüsü deseni.</p>
+        <p class="price">450 TL</p><a class="btn" href="contact.html?urun=Lavanta Atkı">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="aksesuar">
+        <img src="images/canta.jpg" alt="Mor Bahçe Çanta">
+        <div><h3>Mor Bahçe Çanta</h3><p>Pamuk ipten tığ işi omuz çantası, astarlı ve günlük kullanıma uygun.</p>
+        <p class="price">600 TL</p><a class="btn" href="contact.html?urun=Mor Bahçe Çanta">Sipariş ver</a></div>
+      </article>
+      <article class="card" data-cat="ev">
+        <img src="images/battaniye.jpg" alt="Menekşe Battaniye">
+        <div><h3>Menekşe Battaniye</h3><p>Motifleri tek tek örülüp birleştirilen 100×140 cm diz battaniyesi.</p>
+        <p class="price">1250 TL</p><a class="btn" href="contact.html?urun=Menekşe Battaniye">Sipariş ver</a></div>
+      </article>
+    </div>
+  </main>
+  <footer>Mor İlmek. İlmek ilmek, elde örülür. © <span id="year">2026</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
